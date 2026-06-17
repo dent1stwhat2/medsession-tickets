@@ -1,0 +1,27 @@
+{
+  "name": "MedSession Tickets",
+  "short_name": "MedTickets",
+  "description": "Локальная база экзаменационных билетов, дисциплин, файлов и учебных заметок для студента медицинского университета.",
+  "start_url": ".",
+  "scope": ".",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#20283A",
+  "theme_color": "#20283A",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "apple-touch-icon.svg",
+      "sizes": "180x180",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ],
+  "categories": ["education", "medical", "productivity"],
+  "lang": "ru"
+}
